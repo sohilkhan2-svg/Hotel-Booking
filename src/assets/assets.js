@@ -142,20 +142,18 @@ export const hotelDummyData = {
 
 // Rooms Dummy Data
 export const roomsDummyData = [
-   {
-    "id": 1,
-    "name": "Gyanav Hotel and Restaurant",
-    "city": "Udaipur",
-    "star_rating": 3,
-    "area": "Gyanav Restaurant, 313001 Udaipur,",
-    "price_per_night_inr": 750,
-    "amenities": "AC,Breakfast,Swimming Pool",
-    "image1_url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668699732.jpg?k=5b5f28841268db7c1c4513dc6c560e040474ec8e159b19bb562fef5b552a00c1&o=",
-    "image2_url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668699734.jpg?k=2c88b3710f628c9b60a308f295ba10954c9953db764eb27e06ce295b8b796ebb&o=",
-    "image3_url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668699736.jpg?k=12069dd01602c7a4b3d27def627f086c5a21ba76d09e0f3a87d864a42ab6be31&o=",
-    "image4_url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668699738.jpg?k=4286c4ec69d89dc95a4f3de899b3f5039caa7feda4e49e9ed4f61c616d82f25b&o=",
-    "description": "Gyanav Hotel and Restaurant in Udaipur offers family rooms with private bathrooms, city views, and modern amenities such as air-conditioning and wardrobes. Each room includes a shower and tiled floors, ensuring a pleasant stay."
-  },
+    {
+        "_id": "67f7647c197ac559e4089b96",
+        "hotel": hotelDummyData,
+        "roomType": "Double Bed",
+        "pricePerNight": 399,
+        "amenities": ["Room Service", "Mountain View", "Pool Access"],
+        "images": [roomImg1, roomImg2, roomImg3, roomImg4],
+        "isAvailable": true,
+        "createdAt": "2025-04-10T06:26:04.013Z",
+        "updatedAt": "2025-04-10T06:26:04.013Z",
+        "__v": 0
+    },
     {
         "_id": "67f76452197ac559e4089b8e",
         "hotel": hotelDummyData,
@@ -191,35 +189,8 @@ export const roomsDummyData = [
         "createdAt": "2025-04-10T06:23:20.252Z",
         "updatedAt": "2025-04-10T06:23:20.252Z",
         "__v": 0
-    },
-    // 🔹 New Room 5
-    {
-        "_id": "67f765a2197ac559e4089ba0",
-        "hotel": hotelDummyData,
-        "roomType": "Luxury Suite",
-        "pricePerNight": 599,
-        "amenities": ["Free WiFi", "Spa Access", "Sea View"],
-        "images": [roomImg2, roomImg1, roomImg3, roomImg4],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:28:10.000Z",
-        "updatedAt": "2025-04-10T06:28:10.000Z",
-        "__v": 0
-    },
-    // 🔹 New Room 6
-    {
-        "_id": "67f765f2197ac559e4089ba5",
-        "hotel": hotelDummyData,
-        "roomType": "Family Room",
-        "pricePerNight": 449,
-        "amenities": ["Free Breakfast", "Kids Play Area", "Room Service"],
-        "images": [roomImg1, roomImg4, roomImg2, roomImg3],
-        "isAvailable": true,
-        "createdAt": "2025-04-10T06:29:20.000Z",
-        "updatedAt": "2025-04-10T06:29:20.000Z",
-        "__v": 0
     }
 ]
-
 
 
 
@@ -291,8 +262,6 @@ const BookIcon = ()=>(
 )
 
 */
-
-
 
 
 export const HotelData=[
